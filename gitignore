@@ -1,0 +1,63 @@
+# ========================
+# Jupyter Notebook
+# ========================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# ========================
+# DuckDB Database
+# ========================
+*.duckdb
+*.duckdb.wal
+
+# ========================
+# Dataset (file CSV besar)
+# ========================
+dataset/
+*.csv
+
+# Kalau mau tetap track folder dataset tapi bukan isinya,
+# uncomment baris berikut:
+# !dataset/.gitkeep
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+.venv/
+venv/
+env/
+ENV/
+
+# ========================
+# Environment & Config
+# ========================
+.env
+.env.*
+*.env
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
